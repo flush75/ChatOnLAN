@@ -1,0 +1,36 @@
+Projet ChatOnLAN
+
+Préparation :
+
+On va fonctionner avec le même système que les autres projets à savoir créer ces fichiers à la racine :
+
+- AGENTS.md : Contiendra les consignes pour codex et autres Agent IA
+
+- TEXTES.md : contiendra les différents textes affichés dansd le projet
+
+- ABOUT.mf : contiendra les informations à afficher dans le « à propos de »
+
+Ce projet vise à créer une application Windows (10 & 11) dans un premier temps, qui permettra de discuter quand on est sur le même réseau local. Pour commencer on aura une seule salle de discussion avec possibilité d’envoyer des messages écrits, on conservera l’historique complet pour commencer en affichant toujours les derniers messages. Il faudra cliquer sur un bouton « Historique » pour avoir accès aux messages plus anciens de 1 mois. Chaque utilisateur pourra changer son pseudo, c’est celui ci qui sera utilisé dans le chat.  
+On aura le choix d’activer un petit son pour signifier qu’on a reçu un message, et de le mettre en silencieux,
+
+Il faut que l’interface soit minimaliste et réduite pour tenir dans une petite partie de l’écran.  
+L’application s’ouvre sur le menu « Paramètres » (accessible via un petit engrenage quand on est dans le chat) et on pourra y définir les différents paramètres existants, utiles.
+
+L’adresse de la passerelle actuelle (box internet) est 192.168.1.1  
+On affichera l’IP de la personne qui poste
+
+Il faut structurer le code de manière à prévoir les évolutions suivantes plus tard :
+
+- On pourra envoyer des messages vocaux plus 
+
+- On pourra créer différents salons et les protéger avec mot de passe au choix
+
+- On pourra le mettre en overlay par dessus des applications à la demande
+
+- On portera cette application sur Android si possible, plus tard
+
+- On portera cette application sur Iphone si possible, plus tard
+
+As-tu besoin d’autres informations avant de préparer le prompt pour Codex ?  
+On commencera en V0.1
+
