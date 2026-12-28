@@ -3,3 +3,5 @@ obj/
 .packages/
 dist/
 *.user
+ChatOnLAN-V0.2.apk
+.dotnet-android/

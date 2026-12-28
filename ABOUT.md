@@ -1,7 +1,7 @@
 ﻿# ChatOnLAN
-Version 0.1
+Version 0.2 — Android
 
 Messagerie instantanée sur réseau local, pair à pair.
 
-C# / .NET et Avalonia UI.
-Historique local SQLite synchronisé entre participants.
+Compatible avec ChatOnLAN Windows V0.1.
+C# / .NET, interface native Android et historique SQLite partagé.
