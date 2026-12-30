@@ -1,4 +1,27 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><TargetFramework>net8.0</TargetFramework><OutputType>WinExe</OutputType><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><Version>0.1.0</Version><ApplicationManifest>app.manifest</ApplicationManifest></PropertyGroup>
-  <ItemGroup><PackageReference Include="Avalonia.Desktop" Version="11.3.12" /><PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.12" /><PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.22" /><EmbeddedResource Include="../TEXTES.md" Link="TEXTES.md" /><EmbeddedResource Include="../ABOUT.md" Link="ABOUT.md" /></ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.1.6</Version>
+    <AssemblyVersion>1.1.6</AssemblyVersion>
+    <FileVersion>1.1.6</FileVersion>
+    <ApplicationIcon>Resources/icone.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Integration" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.3.12" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.12" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.22" />
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <PackageReference Include="Concentus" Version="2.2.2" />
+    <PackageReference Include="SpeexDSPSharp" Version="1.3.0" />
+    <EmbeddedResource Include="../TEXTES.md" Link="TEXTES.md" />
+    <EmbeddedResource Include="../ABOUT.md" Link="ABOUT.md" />
+    <EmbeddedResource Include="../assets/**/*.mp3" LogicalName="ChatOnLAN.Assets.%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../assets/icone.png" LogicalName="ChatOnLAN.Assets.icone.png" />
+    <EmbeddedResource Include="Resources/icone.ico" LogicalName="ChatOnLAN.Assets.icone.ico" />
+  </ItemGroup>
 </Project>

@@ -3,3 +3,4 @@ obj/
 .packages/
 dist/
 *.user
+.dotnet-android/

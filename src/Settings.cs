@@ -10,9 +10,19 @@ public sealed class Settings
     public bool Sound { get; set; } = true;
     public bool Visual { get; set; } = true;
     public bool Startup { get; set; }
+    public bool VoiceNotifications { get; set; } = true;
+    public bool PushToTalk { get; set; }
+    public string? Microphone { get; set; }
+    public string? Speakers { get; set; }
+    public System.Collections.Concurrent.ConcurrentDictionary<Guid, double> VoiceVolumes { get; set; } = new();
     public static Settings Load(string path)
     {
-        try { return JsonSerializer.Deserialize<Settings>(File.ReadAllText(path)) ?? new(); }
+        try
+        {
+            var settings = JsonSerializer.Deserialize<Settings>(File.ReadAllText(path)) ?? new();
+            settings.VoiceVolumes ??= new();
+            return settings;
+        }
         catch (IOException) { return new(); }
         catch (JsonException) { return new(); }
     }

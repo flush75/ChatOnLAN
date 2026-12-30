@@ -21,7 +21,7 @@ On affichera l’IP de la personne qui poste
 
 Il faut structurer le code de manière à prévoir les évolutions suivantes plus tard :
 
-- On pourra envoyer des messages vocaux plus 
+- On pourra envoyer des messages vocaux plus
 
 - On pourra créer différents salons et les protéger avec mot de passe au choix
 
@@ -33,4 +33,38 @@ Il faut structurer le code de manière à prévoir les évolutions suivantes plu
 
 As-tu besoin d’autres informations avant de préparer le prompt pour Codex ?  
 On commencera en V0.1
+
+**V0.2** Android first Push
+
+Passer tout ceci sur une branche à part pour une applicatino android
+
+**V0.1.1** Windows ajout chat vocal
+
+**V0.1.1.2**  
+Sur android on reçoit directement le message envoyé. Sur windows, on doit envoyer un message pour recevoir ceux qui ont été reçus. Est-ce possible de corriger ceci sans que l’application ne devienne trop gourmande en requête réseau?  
+Autre chose, j’aimerai qu’en cliquant sur l’IP d’un participant, ça lance le son « assets/cri.mp3 » sur le terminal distant. Ceci sera une fonctionnalité cachée.  
+Tous les MP3 présents dans assets seront à disposition de l’application android ou Windows (on s’occupera de Android plus tard).  
+On va modifier l’icone de l’application partout où c’est utilisé, c’est dans « assets/icone.png ».
+
+**V1.1.3**  
+1 - Alors il semblerait qu’il y ait un problème de synchronisation. Seul le dernier connecté à l’application/salon reçoit les messages en instantané hors tout el monde doit les recevoir en instantané.  
+2 - Ensuite, le chat vocale semble se déconnecter/reconnecter en boucle, avec l’indicateur qui fait 1 puis 0 puis 1 puis 0  comme si quelque chose ou qqun essayait de se décoi/reco sans arrêt.  
+Il faut régler ce problème et n’essayer de se connecter que lorsque l’on clique sur le serveur vocale et bien déconnecter quand on quitte le serveur vocale ou l’application.  
+3 - Dans le à propos il faut indiquer la bonne version, ici c’est la V1.1.3  
+4 – Le déclenchement du sons « cri.mp3 » ne se fait pas quand on clique sur l’IP de la personne, à fixer.
+
+**V1.1.4**
+
+Il y a toujours quelques chose qui se déconnecte et reconnecte sans cesse au chat vocal, il faut empocher ceci.  
+Ensuite, le nombre de participants s’incrémente à chaque connexion, alors qu’il ne doit compter que les personnes réellement connectées, quel que soit la méthode.  
+Enfin, il arrive qu’il y ait de multiples fenêtres chat qui s’ouvre, il n’en faut qu’une seule et empêcher le lancement d’autres fenêtres si c’est déjà lancé.
+
+**V1.1.5**
+
+Il faut augmenter la qualité du son qui transite, passer en HD.  
+Quand Android quitte, il reste « en ligne » dans le salon. Il faut pinguer les IP pour vérifier si le logiciel est toujours lancé sur l’IP qui était enregistrée et la retirer de la liste du salon.  
+Il faut aussi autoriser l’envoi de fichier, une seul à la fois pour commencer.  
+Enfin, le raccourci « shift+entrée » enverra le message comme si on cliquait sur envoyer.
+
+**V0.2.X**
 
